@@ -1,0 +1,26 @@
+{
+    "id": "F9C009AA",
+    "path": "~/bioinformatics/training/RTraining/04.R_MASS_data_analysis.R",
+    "project_path": "04.R_MASS_data_analysis.R",
+    "type": "r_source",
+    "hash": "1873567302",
+    "contents": "",
+    "dirty": false,
+    "created": 1763717776462.0,
+    "source_on_save": false,
+    "relative_order": 4,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "6,33",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1763937937,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1763937937358,
+    "read_only": false,
+    "read_only_alternatives": []
+}
